@@ -1,0 +1,28 @@
+=== SUITE 1 - CAMINHOS BASICOS (original) | JDK 21.0.2 | implementacao: build/original ===
+[PASSOU] CT-A1 | metodo: calcularAcrescimo | caminho: C1 | pre-condicao: instancia nova | entrada: pagamento="PIX", subtotal=100, parcelas=1 | esperado: retorna 0.0 | observado: retorna 0.0
+[PASSOU] CT-A2 | metodo: calcularAcrescimo | caminho: C2 | pre-condicao: instancia nova | entrada: pagamento="CREDITO", subtotal=100, parcelas=3 | esperado: retorna 8.0 | observado: retorna 8.0
+[PASSOU] CT-A3 | metodo: calcularAcrescimo | caminho: C3 | pre-condicao: instancia nova | entrada: pagamento="CREDITO", subtotal=100, parcelas=1 | esperado: retorna 3.0 | observado: retorna 3.0
+[PASSOU] CT-A4 | metodo: calcularAcrescimo | caminho: C4 | pre-condicao: instancia nova | entrada: pagamento="BOLETO", subtotal=100, parcelas=1 | esperado: retorna 0.0 | observado: retorna 0.0
+[PASSOU] CT-A5 | metodo: calcularAcrescimo | caminho: C2 (limite parcelas=2) | pre-condicao: instancia nova | entrada: pagamento="CREDITO", subtotal=100, parcelas=2 | esperado: retorna 8.0 | observado: retorna 8.0
+[PASSOU] CT-A6 | metodo: calcularAcrescimo | caminho: C3 (parcelas=0, invalido) | pre-condicao: instancia nova | entrada: pagamento="CREDITO", subtotal=100, parcelas=0 | esperado: retorna 3.0 | observado: retorna 3.0
+[PASSOU] CT-A7 | metodo: calcularAcrescimo | caminho: C4 (minusculas) | pre-condicao: instancia nova | entrada: pagamento="credito", subtotal=100, parcelas=3 | esperado: retorna 0.0 | observado: retorna 0.0
+[PASSOU] CT-A8 | metodo: calcularAcrescimo | caminho: excecao no no 3 (propagada) | pre-condicao: instancia nova | entrada: pagamento=null, subtotal=100, parcelas=1 | esperado: lanca NullPointerException | observado: lanca NullPointerException
+[PASSOU] CT-P1 | metodo: processar | caminho: CB1 | pre-condicao: instancia nova | entrada: precos={}, PIX, vip=false, 1x | esperado: retorna true; ultimoTotal=0.0 | observado: retorna true; ultimoTotal=0.0
+[PASSOU] CT-P2 | metodo: processar | caminho: CB2 + C1 | pre-condicao: instancia nova | entrada: precos={50}, PIX, vip=false, 1x | esperado: retorna true; ultimoTotal=50.0 | observado: retorna true; ultimoTotal=50.0
+[PASSOU] CT-P3 | metodo: processar | caminho: CB3 | pre-condicao: instancia nova | entrada: precos={-10}, PIX, vip=false, 1x | esperado: retorna true; ultimoTotal=0.0 | observado: retorna true; ultimoTotal=0.0
+[PASSOU] CT-P4 | metodo: processar | caminho: CB4 + C1 | pre-condicao: instancia nova | entrada: precos={150}, PIX, vip=true, 1x | esperado: retorna true; ultimoTotal=135.0 | observado: retorna true; ultimoTotal=135.0
+[PASSOU] CT-P5 | metodo: processar | caminho: CB5 (duble) | pre-condicao: instancia nova de StubAcrescimoNegativo (acrescimo=-1000) | entrada: precos={50}, PIX, vip=false, 1x | esperado: retorna false; ultimoTotal=0.0 | observado: retorna false; ultimoTotal=0.0
+[PASSOU] CT-P6 | metodo: processar | caminho: CB6 | pre-condicao: instancia nova | entrada: precos=null, PIX, vip=false, 1x | esperado: retorna false; ultimoTotal=0.0 | observado: retorna false; ultimoTotal=0.0
+[PASSOU] CT-P7 | metodo: processar | caminho: CB7 (NPE em calcularAcrescimo) | pre-condicao: instancia nova | entrada: precos={50}, pagamento=null, vip=false, 1x | esperado: retorna false; ultimoTotal=0.0 | observado: retorna false; ultimoTotal=0.0
+[PASSOU] CT-P8 | metodo: processar | caminho: CB2 -> CB6 | pre-condicao: pedido anterior {50} PIX aprovado | entrada: precos=null, PIX, vip=false, 1x | esperado: retorna true; ultimoTotal=50.0 | observado: retorna true; ultimoTotal=50.0
+[PASSOU] CT-P9 | metodo: processar | caminho: CB2 -> CB7 | pre-condicao: pedido anterior {50} PIX aprovado | entrada: precos={80}, pagamento=null, vip=false, 1x | esperado: retorna true; ultimoTotal=50.0 | observado: retorna true; ultimoTotal=50.0
+[PASSOU] CT-P10 | metodo: processar | caminho: CB2 -> CB7 (duble) | pre-condicao: StubFalhaInterna; pedido anterior {50} aprovado; depois falhar=true | entrada: precos={80}, PIX, vip=false, 1x | esperado: retorna true; ultimoTotal=50.0 | observado: retorna true; ultimoTotal=50.0
+[PASSOU] CT-P11 | metodo: processar | caminho: CB4 + C2 | pre-condicao: instancia nova | entrada: precos={50,60}, CREDITO, vip=true, 3x | esperado: retorna true; ultimoTotal=106.92 | observado: retorna true; ultimoTotal=106.92
+[PASSOU] CT-P12 | metodo: processar | caminho: CB2 + C3 | pre-condicao: instancia nova | entrada: precos={200}, CREDITO, vip=false, 1x | esperado: retorna true; ultimoTotal=206.0 | observado: retorna true; ultimoTotal=206.0
+[PASSOU] CT-P13 | metodo: processar | caminho: CB2 + C4 | pre-condicao: instancia nova | entrada: precos={200}, BOLETO, vip=false, 1x | esperado: retorna true; ultimoTotal=200.0 | observado: retorna true; ultimoTotal=200.0
+[PASSOU] CT-P14 | metodo: processar | caminho: CB2 (vip=T, subtotal=100: limite) | pre-condicao: instancia nova | entrada: precos={100}, PIX, vip=true, 1x | esperado: retorna true; ultimoTotal=100.0 | observado: retorna true; ultimoTotal=100.0
+[PASSOU] CT-P15 | metodo: processar | caminho: CB2 (vip=F, subtotal>100) | pre-condicao: instancia nova | entrada: precos={150}, PIX, vip=false, 1x | esperado: retorna true; ultimoTotal=150.0 | observado: retorna true; ultimoTotal=150.0
+[PASSOU] CT-P16 | metodo: processar | caminho: laco com 3 iteracoes (T,F,T no no 5) | pre-condicao: instancia nova | entrada: precos={30,-5,20}, PIX, vip=false, 1x | esperado: retorna true; ultimoTotal=50.0 | observado: retorna true; ultimoTotal=50.0
+--- SUITE 1 - CAMINHOS BASICOS (original): 24 casos, 24 passaram, 0 falharam ---
+
+codigo de saida: 0 (esperado: 0)

@@ -1,0 +1,29 @@
+digraph grafo_calcularAcrescimo {
+  node [shape=circle, fontname="Arial"];
+  1 [shape=circle, style=filled, fillcolor="#e6e6e6", tooltip="Entrada de calcularAcrescimo (L6)"];
+  2 [shape=circle, style=filled, fillcolor="#ffffff", tooltip="L7  acrescimo = 0"];
+  3 [shape=doublecircle, style=filled, fillcolor="#fff3c4", tooltip="L8  switch (pagamento)  [decisão, 3 saídas]"];
+  4 [shape=circle, style=filled, fillcolor="#ffffff", tooltip="L10 acrescimo = 0   (case PIX)"];
+  5 [shape=circle, style=filled, fillcolor="#ffffff", tooltip="L11 break"];
+  6 [shape=doublecircle, style=filled, fillcolor="#fff3c4", tooltip="L13 if (parcelas > 1)  [decisão]"];
+  7 [shape=circle, style=filled, fillcolor="#ffffff", tooltip="L14 acrescimo = subtotal * 0.08"];
+  8 [shape=circle, style=filled, fillcolor="#ffffff", tooltip="L16 acrescimo = subtotal * 0.03"];
+  9 [shape=circle, style=filled, fillcolor="#ffffff", tooltip="L18 break"];
+  10 [shape=circle, style=filled, fillcolor="#ffffff", tooltip="L20 acrescimo = 0   (default)"];
+  11 [shape=circle, style=filled, fillcolor="#ffffff", tooltip="L22 return acrescimo"];
+  12 [shape=circle, style=filled, fillcolor="#e6e6e6", tooltip="Saída (L23)"];
+  1 -> 2 [label="e1"];
+  2 -> 3 [label="e2"];
+  3 -> 4 [label="e3 case \"PIX\""];
+  4 -> 5 [label="e4"];
+  5 -> 11 [label="e5 break"];
+  3 -> 6 [label="e6 case \"CREDITO\""];
+  6 -> 7 [label="e7 V"];
+  6 -> 8 [label="e8 F"];
+  7 -> 9 [label="e9"];
+  8 -> 9 [label="e10"];
+  9 -> 11 [label="e11 break"];
+  3 -> 10 [label="e12 default"];
+  10 -> 11 [label="e13 fim do switch"];
+  11 -> 12 [label="e14"];
+}

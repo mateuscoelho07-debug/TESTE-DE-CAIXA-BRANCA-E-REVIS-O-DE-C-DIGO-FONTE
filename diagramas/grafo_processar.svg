@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1390" height="950" viewBox="0 0 1390 950" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="sn" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker><marker id="sx" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<rect width="1390" height="950" fill="#ffffff"/>
+<text x="20" y="28" font-size="18" font-weight="bold" fill="#111">Grafo de fluxo — processar(double[], String, boolean, int)</text>
+<text x="870" y="28" font-size="13" fill="#555">ProcessadorPedidos.java (código ORIGINAL)</text>
+<line x1="340.0" y1="82.0" x2="340.0" y2="118.0" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="348" y="96" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e1</text>
+<line x1="340.0" y1="162.0" x2="340.0" y2="193.0" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="348" y="174" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e2</text>
+<line x1="340.0" y1="237.0" x2="340.0" y2="278.0" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="348" y="254" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e3</text>
+<line x1="322.4" y1="313.2" x2="237.6" y2="376.8" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="288" y="341" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e4  V</text>
+<line x1="204.9" y1="406.0" x2="155.1" y2="459.0" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="166" y="420" text-anchor="end" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e5  V</text>
+<line x1="220.0" y1="412.0" x2="220.0" y2="538.0" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="232" y="470" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e6  F</text>
+<line x1="155.1" y1="491.0" x2="204.9" y2="544.0" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="188" y="514" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e7</text>
+<path d="M198.5,564.8 C40,600 40,260 318.2,297.1" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="70" y="300" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e8  volta do laço</text>
+<line x1="357.6" y1="313.2" x2="442.4" y2="376.8" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="450" y="330" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e9  F (fim do laço)</text>
+<line x1="476.8" y1="404.2" x2="543.2" y2="460.8" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="518" y="428" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e10  V</text>
+<line x1="460.0" y1="412.0" x2="460.0" y2="538.0" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="452" y="470" text-anchor="end" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e11  F</text>
+<line x1="543.2" y1="489.2" x2="476.8" y2="545.8" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="528" y="532" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e12</text>
+<line x1="460.0" y1="582.0" x2="460.0" y2="623.0" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="468" y="598" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e13</text>
+<line x1="476.8" y1="659.2" x2="543.2" y2="715.8" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="518" y="684" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e14  V</text>
+<line x1="460.0" y1="667.0" x2="460.0" y2="793.0" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="452" y="735" text-anchor="end" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e15  F</text>
+<line x1="543.2" y1="744.2" x2="476.8" y2="800.8" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="528" y="787" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e16</text>
+<path d="M362.0,300.0 Q800,300 771.9,623.1" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#sx)"/>
+<text x="650" y="285" text-anchor="start" font-size="11.5" fill="#c0392b" stroke="#fff" stroke-width="3" paint-order="stroke">e17  NPE: precos == null</text>
+<line x1="481.2" y1="565.8" x2="748.8" y2="639.2" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#sx)"/>
+<text x="610" y="585" text-anchor="start" font-size="11.5" fill="#c0392b" stroke="#fff" stroke-width="3" paint-order="stroke">e18  NPE: pagamento == null</text>
+<path d="M770.0,667.0 Q770,815 482.0,815.0" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#sx)"/>
+<text x="700" y="800" text-anchor="start" font-size="11.5" fill="#c0392b" stroke="#fff" stroke-width="3" paint-order="stroke">e19</text>
+<line x1="460.0" y1="837.0" x2="460.0" y2="873.0" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="468" y="851" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e20</text>
+<circle cx="340" cy="60" r="22" fill="#e6e6e6" stroke="#222" stroke-width="1.6"/>
+<text x="340" y="65" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">1</text>
+<circle cx="340" cy="140" r="22" fill="#ffffff" stroke="#222" stroke-width="1.6"/>
+<text x="340" y="145" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">2</text>
+<circle cx="340" cy="215" r="22" fill="#ffffff" stroke="#222" stroke-width="1.6"/>
+<text x="340" y="220" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">3</text>
+<circle cx="340" cy="300" r="22" fill="#fff3c4" stroke="#222" stroke-width="2.4"/>
+<text x="340" y="305" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">4</text>
+<circle cx="220" cy="390" r="22" fill="#fff3c4" stroke="#222" stroke-width="2.4"/>
+<text x="220" y="395" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">5</text>
+<circle cx="140" cy="475" r="22" fill="#ffffff" stroke="#222" stroke-width="1.6"/>
+<text x="140" y="480" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">6</text>
+<circle cx="220" cy="560" r="22" fill="#ffffff" stroke="#222" stroke-width="1.6"/>
+<text x="220" y="565" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">7</text>
+<circle cx="460" cy="390" r="22" fill="#fff3c4" stroke="#222" stroke-width="2.4"/>
+<text x="460" y="395" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">8</text>
+<circle cx="560" cy="475" r="22" fill="#ffffff" stroke="#222" stroke-width="1.6"/>
+<text x="560" y="480" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">9</text>
+<circle cx="460" cy="560" r="22" fill="#ffffff" stroke="#222" stroke-width="1.6"/>
+<text x="460" y="565" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">10</text>
+<circle cx="460" cy="645" r="22" fill="#fff3c4" stroke="#222" stroke-width="2.4"/>
+<text x="460" y="650" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">11</text>
+<circle cx="560" cy="730" r="22" fill="#ffffff" stroke="#222" stroke-width="1.6"/>
+<text x="560" y="735" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">12</text>
+<circle cx="770" cy="645" r="22" fill="#fbdcdc" stroke="#c0392b" stroke-width="1.6"/>
+<text x="770" y="650" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">13</text>
+<circle cx="460" cy="815" r="22" fill="#ffffff" stroke="#222" stroke-width="1.6"/>
+<text x="460" y="820" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">14</text>
+<circle cx="460" cy="895" r="22" fill="#e6e6e6" stroke="#222" stroke-width="1.6"/>
+<text x="460" y="900" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">15</text>
+<text x="870" y="48" font-size="13" font-weight="bold" fill="#111">Nós (linha do código original)</text>
+<circle cx="880" cy="66" r="9" fill="#e6e6e6" stroke="#222"/>
+<text x="880" y="70" font-size="10" font-weight="bold" text-anchor="middle">1</text>
+<text x="896" y="70" font-size="12" fill="#222">Entrada de processar (L25)</text>
+<circle cx="880" cy="92" r="9" fill="#ffffff" stroke="#222"/>
+<text x="880" y="96" font-size="10" font-weight="bold" text-anchor="middle">2</text>
+<text x="896" y="96" font-size="12" fill="#222">L26 subtotal = 0  (L27 início do try)</text>
+<circle cx="880" cy="118" r="9" fill="#ffffff" stroke="#222"/>
+<text x="880" y="122" font-size="10" font-weight="bold" text-anchor="middle">3</text>
+<text x="896" y="122" font-size="12" fill="#222">L28 int i = 0  (inicialização do for)</text>
+<circle cx="880" cy="144" r="9" fill="#fff3c4" stroke="#222"/>
+<text x="880" y="148" font-size="10" font-weight="bold" text-anchor="middle">4</text>
+<text x="896" y="148" font-size="12" fill="#222">L28 i &lt; precos.length  [decisão do laço; pode lançar NPE]</text>
+<circle cx="880" cy="170" r="9" fill="#fff3c4" stroke="#222"/>
+<text x="880" y="174" font-size="10" font-weight="bold" text-anchor="middle">5</text>
+<text x="896" y="174" font-size="12" fill="#222">L29 if (precos[i] &gt;= 0)  [decisão]</text>
+<circle cx="880" cy="196" r="9" fill="#ffffff" stroke="#222"/>
+<text x="880" y="200" font-size="10" font-weight="bold" text-anchor="middle">6</text>
+<text x="896" y="200" font-size="12" fill="#222">L30 subtotal += precos[i]</text>
+<circle cx="880" cy="222" r="9" fill="#ffffff" stroke="#222"/>
+<text x="880" y="226" font-size="10" font-weight="bold" text-anchor="middle">7</text>
+<text x="896" y="226" font-size="12" fill="#222">L28 i++  (incremento, volta ao teste)</text>
+<circle cx="880" cy="248" r="9" fill="#fff3c4" stroke="#222"/>
+<text x="880" y="252" font-size="10" font-weight="bold" text-anchor="middle">8</text>
+<text x="896" y="252" font-size="12" fill="#222">L33 if (vip &amp;&amp; subtotal &gt; 100)  [decisão]</text>
+<circle cx="880" cy="274" r="9" fill="#ffffff" stroke="#222"/>
+<text x="880" y="278" font-size="10" font-weight="bold" text-anchor="middle">9</text>
+<text x="896" y="278" font-size="12" fill="#222">L34 subtotal = subtotal * 0.90</text>
+<circle cx="880" cy="300" r="9" fill="#ffffff" stroke="#222"/>
+<text x="880" y="304" font-size="10" font-weight="bold" text-anchor="middle">10</text>
+<text x="896" y="304" font-size="12" fill="#222">L36 total = subtotal + calcularAcrescimo(...)  [pode lançar NPE]</text>
+<circle cx="880" cy="326" r="9" fill="#fff3c4" stroke="#222"/>
+<text x="880" y="330" font-size="10" font-weight="bold" text-anchor="middle">11</text>
+<text x="896" y="330" font-size="12" fill="#222">L37 if (total &gt;= 0)  [decisão]</text>
+<circle cx="880" cy="352" r="9" fill="#ffffff" stroke="#222"/>
+<text x="880" y="356" font-size="10" font-weight="bold" text-anchor="middle">12</text>
+<text x="896" y="356" font-size="12" fill="#222">L38-39 ultimoTotal = total; aprovado = true</text>
+<circle cx="880" cy="378" r="9" fill="#fbdcdc" stroke="#222"/>
+<text x="880" y="382" font-size="10" font-weight="bold" text-anchor="middle">13</text>
+<text x="896" y="382" font-size="12" fill="#222">L41-43 catch (RuntimeException e)  { vazio }</text>
+<circle cx="880" cy="404" r="9" fill="#ffffff" stroke="#222"/>
+<text x="880" y="408" font-size="10" font-weight="bold" text-anchor="middle">14</text>
+<text x="896" y="408" font-size="12" fill="#222">L44 return aprovado</text>
+<circle cx="880" cy="430" r="9" fill="#e6e6e6" stroke="#222"/>
+<text x="880" y="434" font-size="10" font-weight="bold" text-anchor="middle">15</text>
+<text x="896" y="434" font-size="12" fill="#222">Saída (L45)</text>
+<circle cx="880" cy="470" r="9" fill="#fff3c4" stroke="#222"/>
+<text x="896" y="474" font-size="12" fill="#222">nó de decisão (if / for / switch)</text>
+<circle cx="880" cy="494" r="9" fill="#e6e6e6" stroke="#222"/>
+<text x="896" y="498" font-size="12" fill="#222">entrada / saída do método</text>
+<circle cx="880" cy="518" r="9" fill="#fbdcdc" stroke="#c0392b"/>
+<text x="896" y="522" font-size="12" fill="#222">bloco catch</text>
+<line x1="870" y1="542" x2="892" y2="542" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="900" y="546" font-size="12">aresta de fluxo normal (V = verdadeiro, F = falso)</text>
+<line x1="870" y1="566" x2="892" y2="566" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#sx)"/>
+<text x="900" y="570" font-size="12">aresta excepcional (desvio para o catch)</text>
+<text x="870" y="600" font-size="13" font-weight="bold" fill="#111">N = 15   E = 20   P = 1</text>
+<text x="870" y="622" font-size="13" font-weight="bold" fill="#111">V(G) = E - N + 2P = 20 - 15 + 2 = 7</text>
+<text x="870" y="644" font-size="13" font-weight="bold" fill="#111">Checagem: soma(saídas - 1) dos nós de decisão + 1 = 7</text>
+</svg>

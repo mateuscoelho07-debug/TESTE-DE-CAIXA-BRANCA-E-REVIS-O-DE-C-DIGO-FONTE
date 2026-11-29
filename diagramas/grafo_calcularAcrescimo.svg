@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="740" viewBox="0 0 1230 740" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="sn" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker><marker id="sx" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<rect width="1230" height="740" fill="#ffffff"/>
+<text x="20" y="28" font-size="18" font-weight="bold" fill="#111">Grafo de fluxo — calcularAcrescimo(String, double, int)</text>
+<text x="710" y="28" font-size="13" fill="#555">ProcessadorPedidos.java (código ORIGINAL)</text>
+<line x1="350.0" y1="82.0" x2="350.0" y2="118.0" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="358" y="96" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e1</text>
+<line x1="350.0" y1="162.0" x2="350.0" y2="203.0" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="358" y="178" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e2</text>
+<line x1="329.8" y1="233.7" x2="150.2" y2="311.3" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="205" y="258" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e3  case &quot;PIX&quot;</text>
+<line x1="130.0" y1="342.0" x2="130.0" y2="398.0" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="138" y="366" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e4</text>
+<line x1="147.0" y1="433.9" x2="333.0" y2="586.1" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="118" y="505" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e5  break</text>
+<line x1="350.0" y1="247.0" x2="350.0" y2="298.0" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="358" y="293" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e6  case &quot;CREDITO&quot;</text>
+<line x1="335.3" y1="336.4" x2="274.7" y2="403.6" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="313" y="366" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e7  V</text>
+<line x1="364.7" y1="336.4" x2="425.3" y2="403.6" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="403" y="366" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e8  F</text>
+<line x1="276.0" y1="435.1" x2="334.0" y2="489.9" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="313" y="458" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e9</text>
+<line x1="424.0" y1="435.1" x2="366.0" y2="489.9" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="403" y="458" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e10</text>
+<line x1="350.0" y1="527.0" x2="350.0" y2="578.0" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="343" y="552" text-anchor="end" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e11  break</text>
+<line x1="370.3" y1="233.4" x2="559.7" y2="311.6" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="500" y="258" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e12  default</text>
+<line x1="566.0" y1="337.0" x2="364.0" y2="583.0" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="478" y="462" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e13  fim do switch</text>
+<line x1="350.0" y1="622.0" x2="350.0" y2="663.0" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="358" y="638" text-anchor="start" font-size="11.5" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke">e14</text>
+<circle cx="350" cy="60" r="22" fill="#e6e6e6" stroke="#222" stroke-width="1.6"/>
+<text x="350" y="65" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">1</text>
+<circle cx="350" cy="140" r="22" fill="#ffffff" stroke="#222" stroke-width="1.6"/>
+<text x="350" y="145" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">2</text>
+<circle cx="350" cy="225" r="22" fill="#fff3c4" stroke="#222" stroke-width="2.4"/>
+<text x="350" y="230" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">3</text>
+<circle cx="130" cy="320" r="22" fill="#ffffff" stroke="#222" stroke-width="1.6"/>
+<text x="130" y="325" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">4</text>
+<circle cx="130" cy="420" r="22" fill="#ffffff" stroke="#222" stroke-width="1.6"/>
+<text x="130" y="425" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">5</text>
+<circle cx="350" cy="320" r="22" fill="#fff3c4" stroke="#222" stroke-width="2.4"/>
+<text x="350" y="325" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">6</text>
+<circle cx="260" cy="420" r="22" fill="#ffffff" stroke="#222" stroke-width="1.6"/>
+<text x="260" y="425" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">7</text>
+<circle cx="440" cy="420" r="22" fill="#ffffff" stroke="#222" stroke-width="1.6"/>
+<text x="440" y="425" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">8</text>
+<circle cx="350" cy="505" r="22" fill="#ffffff" stroke="#222" stroke-width="1.6"/>
+<text x="350" y="510" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">9</text>
+<circle cx="580" cy="320" r="22" fill="#ffffff" stroke="#222" stroke-width="1.6"/>
+<text x="580" y="325" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">10</text>
+<circle cx="350" cy="600" r="22" fill="#ffffff" stroke="#222" stroke-width="1.6"/>
+<text x="350" y="605" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">11</text>
+<circle cx="350" cy="685" r="22" fill="#e6e6e6" stroke="#222" stroke-width="1.6"/>
+<text x="350" y="690" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">12</text>
+<text x="710" y="48" font-size="13" font-weight="bold" fill="#111">Nós (linha do código original)</text>
+<circle cx="720" cy="66" r="9" fill="#e6e6e6" stroke="#222"/>
+<text x="720" y="70" font-size="10" font-weight="bold" text-anchor="middle">1</text>
+<text x="736" y="70" font-size="12" fill="#222">Entrada de calcularAcrescimo (L6)</text>
+<circle cx="720" cy="92" r="9" fill="#ffffff" stroke="#222"/>
+<text x="720" y="96" font-size="10" font-weight="bold" text-anchor="middle">2</text>
+<text x="736" y="96" font-size="12" fill="#222">L7  acrescimo = 0</text>
+<circle cx="720" cy="118" r="9" fill="#fff3c4" stroke="#222"/>
+<text x="720" y="122" font-size="10" font-weight="bold" text-anchor="middle">3</text>
+<text x="736" y="122" font-size="12" fill="#222">L8  switch (pagamento)  [decisão, 3 saídas]</text>
+<circle cx="720" cy="144" r="9" fill="#ffffff" stroke="#222"/>
+<text x="720" y="148" font-size="10" font-weight="bold" text-anchor="middle">4</text>
+<text x="736" y="148" font-size="12" fill="#222">L10 acrescimo = 0   (case &quot;PIX&quot;)</text>
+<circle cx="720" cy="170" r="9" fill="#ffffff" stroke="#222"/>
+<text x="720" y="174" font-size="10" font-weight="bold" text-anchor="middle">5</text>
+<text x="736" y="174" font-size="12" fill="#222">L11 break</text>
+<circle cx="720" cy="196" r="9" fill="#fff3c4" stroke="#222"/>
+<text x="720" y="200" font-size="10" font-weight="bold" text-anchor="middle">6</text>
+<text x="736" y="200" font-size="12" fill="#222">L13 if (parcelas &gt; 1)  [decisão]</text>
+<circle cx="720" cy="222" r="9" fill="#ffffff" stroke="#222"/>
+<text x="720" y="226" font-size="10" font-weight="bold" text-anchor="middle">7</text>
+<text x="736" y="226" font-size="12" fill="#222">L14 acrescimo = subtotal * 0.08</text>
+<circle cx="720" cy="248" r="9" fill="#ffffff" stroke="#222"/>
+<text x="720" y="252" font-size="10" font-weight="bold" text-anchor="middle">8</text>
+<text x="736" y="252" font-size="12" fill="#222">L16 acrescimo = subtotal * 0.03</text>
+<circle cx="720" cy="274" r="9" fill="#ffffff" stroke="#222"/>
+<text x="720" y="278" font-size="10" font-weight="bold" text-anchor="middle">9</text>
+<text x="736" y="278" font-size="12" fill="#222">L18 break</text>
+<circle cx="720" cy="300" r="9" fill="#ffffff" stroke="#222"/>
+<text x="720" y="304" font-size="10" font-weight="bold" text-anchor="middle">10</text>
+<text x="736" y="304" font-size="12" fill="#222">L20 acrescimo = 0   (default)</text>
+<circle cx="720" cy="326" r="9" fill="#ffffff" stroke="#222"/>
+<text x="720" y="330" font-size="10" font-weight="bold" text-anchor="middle">11</text>
+<text x="736" y="330" font-size="12" fill="#222">L22 return acrescimo</text>
+<circle cx="720" cy="352" r="9" fill="#e6e6e6" stroke="#222"/>
+<text x="720" y="356" font-size="10" font-weight="bold" text-anchor="middle">12</text>
+<text x="736" y="356" font-size="12" fill="#222">Saída (L23)</text>
+<circle cx="720" cy="392" r="9" fill="#fff3c4" stroke="#222"/>
+<text x="736" y="396" font-size="12" fill="#222">nó de decisão (if / for / switch)</text>
+<circle cx="720" cy="416" r="9" fill="#e6e6e6" stroke="#222"/>
+<text x="736" y="420" font-size="12" fill="#222">entrada / saída do método</text>
+<circle cx="720" cy="440" r="9" fill="#fbdcdc" stroke="#c0392b"/>
+<text x="736" y="444" font-size="12" fill="#222">bloco catch</text>
+<line x1="710" y1="464" x2="732" y2="464" stroke="#333" stroke-width="1.6" marker-end="url(#sn)"/>
+<text x="740" y="468" font-size="12">aresta de fluxo normal (V = verdadeiro, F = falso)</text>
+<line x1="710" y1="488" x2="732" y2="488" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#sx)"/>
+<text x="740" y="492" font-size="12">aresta excepcional (desvio para o catch)</text>
+<text x="710" y="522" font-size="13" font-weight="bold" fill="#111">N = 12   E = 14   P = 1</text>
+<text x="710" y="544" font-size="13" font-weight="bold" fill="#111">V(G) = E - N + 2P = 14 - 12 + 2 = 4</text>
+<text x="710" y="566" font-size="13" font-weight="bold" fill="#111">Checagem: soma(saídas - 1) dos nós de decisão + 1 = 4</text>
+</svg>
