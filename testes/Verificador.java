@@ -9,6 +9,8 @@ import java.util.concurrent.Callable;
  * Cada caso registra: ID, metodo, caminho(s) coberto(s), pre-condicao, entrada,
  * resultado esperado e resultado observado. A comparacao e por igualdade exata
  * de texto, entao o "observado" impresso e exatamente o que foi comparado.
+ *
+ * @author Mateus Coelho Cardoso - RA 250855
  */
 final class Verificador {
 

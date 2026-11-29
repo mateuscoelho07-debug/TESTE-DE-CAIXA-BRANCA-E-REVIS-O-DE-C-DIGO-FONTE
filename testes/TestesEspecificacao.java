@@ -10,6 +10,8 @@ import java.util.concurrent.Callable;
  *   - com revisado/ -> todos os casos devem PASSAR, comprovando as correcoes.
  * Os casos N* sao regras de negocio que a revisao precisa preservar; devem
  * passar nas duas versoes (teste de regressao).
+ *
+ * @author Mateus Coelho Cardoso - RA 250855
  */
 public class TestesEspecificacao {
 

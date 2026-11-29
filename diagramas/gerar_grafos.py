@@ -9,6 +9,8 @@ Os PNG do README sao capturas dos SVG (ver README, secao 4).
 
 Uso:  python gerar_grafos.py   (na pasta diagramas/)
 A propria execucao confere N, E e V(G) = E - N + 2P de cada grafo.
+
+Autor: Mateus Coelho Cardoso - RA 250855
 """
 import math
 import os

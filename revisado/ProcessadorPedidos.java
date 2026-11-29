@@ -31,6 +31,8 @@ import java.util.Locale;
  *
  * <p>A classe guarda estado mutavel e nao e thread-safe: use uma instancia por
  * thread ou sincronize externamente.</p>
+ *
+ * @author Mateus Coelho Cardoso - RA 250855
  */
 public class ProcessadorPedidos {
 
