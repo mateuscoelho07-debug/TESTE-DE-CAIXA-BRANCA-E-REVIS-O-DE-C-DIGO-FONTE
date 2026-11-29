@@ -4,6 +4,8 @@ Relatório técnico da análise estática, modelagem de fluxo, complexidade cicl
 
 | Item | Conteúdo |
 |---|---|
+| Aluno | **Mateus Coelho Cardoso** |
+| RA | **250855** |
 | Cenário atribuído | **3 — processamento de pedidos** |
 | Classe analisada | `ProcessadorPedidos` |
 | Métodos principais (com grafo) | `calcularAcrescimo(String, double, int)` e `processar(double[], String, boolean, int)` |

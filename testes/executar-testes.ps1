@@ -1,3 +1,4 @@
+# Autor: Mateus Coelho Cardoso - RA 250855
 # Compila as duas versoes e executa as suites de teste, salvando as saidas em evidencias/.
 # Uso (PowerShell, na raiz do repositorio):  powershell -ExecutionPolicy Bypass -File .\testes\executar-testes.ps1
 # Requisito: JDK 11+ (javac e java no PATH). Nenhuma dependencia externa.

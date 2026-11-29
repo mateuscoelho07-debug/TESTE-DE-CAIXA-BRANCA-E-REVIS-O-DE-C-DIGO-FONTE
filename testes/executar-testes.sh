@@ -1,5 +1,6 @@
 #!/usr/bin/env sh
 # Compila as duas versoes e executa as suites de teste, salvando as saidas em evidencias/.
+# Autor: Mateus Coelho Cardoso - RA 250855
 # Uso (Linux/macOS/Git Bash, na raiz do repositorio):  sh testes/executar-testes.sh
 # Requisito: JDK 11+ (javac e java no PATH). Nenhuma dependencia externa.
 set -u

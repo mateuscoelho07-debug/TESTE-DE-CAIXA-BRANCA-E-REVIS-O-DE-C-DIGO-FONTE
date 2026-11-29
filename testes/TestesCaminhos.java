@@ -9,6 +9,8 @@
  *
  * Caminhos que dependem de condicoes dificeis de induzir usam dubles de teste
  * (subclasses que sobrescrevem calcularAcrescimo).
+ *
+ * @author Mateus Coelho Cardoso - RA 250855
  */
 public class TestesCaminhos {
 
