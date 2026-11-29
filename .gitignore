@@ -1,5 +1,0 @@
-# saida de compilacao gerada por executar-testes.ps1 / executar-testes.sh
-build/
-*.class
-# arquivos temporarios do Excel
-~$*.xlsx
