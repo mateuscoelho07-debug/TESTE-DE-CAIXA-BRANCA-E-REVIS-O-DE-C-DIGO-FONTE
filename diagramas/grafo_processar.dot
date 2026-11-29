@@ -1,0 +1,38 @@
+digraph grafo_processar {
+  node [shape=circle, fontname="Arial"];
+  1 [shape=circle, style=filled, fillcolor="#e6e6e6", tooltip="Entrada de processar (L25)"];
+  2 [shape=circle, style=filled, fillcolor="#ffffff", tooltip="L26 subtotal = 0  (L27 início do try)"];
+  3 [shape=circle, style=filled, fillcolor="#ffffff", tooltip="L28 int i = 0  (inicialização do for)"];
+  4 [shape=doublecircle, style=filled, fillcolor="#fff3c4", tooltip="L28 i < precos.length  [decisão do laço; pode lançar NPE]"];
+  5 [shape=doublecircle, style=filled, fillcolor="#fff3c4", tooltip="L29 if (precos[i] >= 0)  [decisão]"];
+  6 [shape=circle, style=filled, fillcolor="#ffffff", tooltip="L30 subtotal += precos[i]"];
+  7 [shape=circle, style=filled, fillcolor="#ffffff", tooltip="L28 i++  (incremento, volta ao teste)"];
+  8 [shape=doublecircle, style=filled, fillcolor="#fff3c4", tooltip="L33 if (vip && subtotal > 100)  [decisão]"];
+  9 [shape=circle, style=filled, fillcolor="#ffffff", tooltip="L34 subtotal = subtotal * 0.90"];
+  10 [shape=circle, style=filled, fillcolor="#ffffff", tooltip="L36 total = subtotal + calcularAcrescimo(...)  [pode lançar NPE]"];
+  11 [shape=doublecircle, style=filled, fillcolor="#fff3c4", tooltip="L37 if (total >= 0)  [decisão]"];
+  12 [shape=circle, style=filled, fillcolor="#ffffff", tooltip="L38-39 ultimoTotal = total; aprovado = true"];
+  13 [shape=circle, style=filled, fillcolor="#fbdcdc", tooltip="L41-43 catch (RuntimeException e)  { vazio }"];
+  14 [shape=circle, style=filled, fillcolor="#ffffff", tooltip="L44 return aprovado"];
+  15 [shape=circle, style=filled, fillcolor="#e6e6e6", tooltip="Saída (L45)"];
+  1 -> 2 [label="e1"];
+  2 -> 3 [label="e2"];
+  3 -> 4 [label="e3"];
+  4 -> 5 [label="e4 V"];
+  5 -> 6 [label="e5 V"];
+  5 -> 7 [label="e6 F"];
+  6 -> 7 [label="e7"];
+  7 -> 4 [label="e8 volta do laço"];
+  4 -> 8 [label="e9 F (fim do laço)"];
+  8 -> 9 [label="e10 V"];
+  8 -> 10 [label="e11 F"];
+  9 -> 10 [label="e12"];
+  10 -> 11 [label="e13"];
+  11 -> 12 [label="e14 V"];
+  11 -> 14 [label="e15 F"];
+  12 -> 14 [label="e16"];
+  4 -> 13 [label="e17 NPE: precos == null", style=dashed, color="#c0392b", fontcolor="#c0392b"];
+  10 -> 13 [label="e18 NPE: pagamento == null", style=dashed, color="#c0392b", fontcolor="#c0392b"];
+  13 -> 14 [label="e19", style=dashed, color="#c0392b", fontcolor="#c0392b"];
+  14 -> 15 [label="e20"];
+}
