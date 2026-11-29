@@ -49,19 +49,19 @@ Requisito: JDK 11 ou superior com `javac` e `java` no PATH. Não há dependênci
 **Windows (PowerShell), na raiz do repositório:**
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\executar-testes.ps1
+powershell -ExecutionPolicy Bypass -File .\testes\executar-testes.ps1
 ```
 
 **Linux, macOS ou Git Bash:**
 
 ```sh
-sh executar-testes.sh
+sh testes/executar-testes.sh
 ```
 
 O script:
 
-1. compila `original/` com as suítes de teste em `build/original/`;
-2. compila `revisado/` com a suíte de especificação em `build/revisado/` (as duas classes têm o mesmo nome e a mesma API pública, por isso são compiladas em pastas separadas);
+1. compila `original/` com as suítes de teste em uma pasta temporária (subpasta `original`), fora do repositório;
+2. compila `revisado/` com a suíte de especificação na subpasta `revisado` dessa pasta temporária (as duas classes têm o mesmo nome e a mesma API pública, por isso são compiladas em pastas separadas);
 3. executa três rodadas e grava a saída em `evidencias/`:
 
 | Rodada | Classe de teste | Implementação | Resultado esperado | Evidência |
@@ -75,11 +75,11 @@ No final, o script imprime `RESULTADO GERAL: conforme o esperado` quando as trê
 Para executar só a versão corrigida, sem o script:
 
 ```powershell
-javac -encoding UTF-8 -d build/revisado revisado/ProcessadorPedidos.java testes/Verificador.java testes/TestesEspecificacao.java
+javac -encoding UTF-8 -d "$env:TEMP\revisado" revisado/ProcessadorPedidos.java testes/Verificador.java testes/TestesEspecificacao.java
 ```
 
 ```powershell
-java -cp build/revisado TestesEspecificacao
+java -cp "$env:TEMP\revisado" TestesEspecificacao
 ```
 
 ### Estrutura do repositório
@@ -89,6 +89,7 @@ atividade-caixa-branca/
 ├── original/ProcessadorPedidos.java    # código-base, sem alterações
 ├── revisado/ProcessadorPedidos.java    # versão corrigida e comentada ([Rnn] = ocorrência corrigida)
 ├── testes/
+│   ├── executar-testes.ps1 / .sh       # procedimento reproduzível
 │   ├── Verificador.java                # mini-framework de asserção (sem dependências)
 │   ├── TestesCaminhos.java             # suíte 1: caminhos básicos no original (inclui dublês)
 │   └── TestesEspecificacao.java        # suíte 2: comportamento esperado, roda nas duas versões
@@ -97,7 +98,6 @@ atividade-caixa-branca/
 │   ├── grafo_calcularAcrescimo.{png,svg,dot}
 │   └── grafo_processar.{png,svg,dot}
 ├── evidencias/                         # saídas das 3 rodadas de teste
-├── executar-testes.ps1 / executar-testes.sh
 ├── PLANO_DE_TESTE.xlsx                 # aba CAIXA BRANCO (ESTÁTICO)
 └── README.md
 ```
@@ -317,7 +317,7 @@ Na versão revisada, o cálculo usado por `processar` é um método `private sta
 
 - **Pré-condição comum:** `instância nova` significa um `new ProcessadorPedidos()` sem chamadas anteriores.
 - **Formato do resultado:** `retorna X; ultimoTotal=Y` é o retorno do método seguido de `getUltimoTotal()` logo após a chamada; `lanca Exceção` indica que a chamada terminou com essa exceção.
-- **Evidência:** cada linha aparece literalmente, com entrada, esperado e observado, no arquivo de log indicado. Ela é reproduzível com `executar-testes.ps1` (seção 2).
+- **Evidência:** cada linha aparece literalmente, com entrada, esperado e observado, no arquivo de log indicado. Ela é reproduzível com `testes/executar-testes.ps1` (seção 2).
 
 ### Suíte 1 — caminhos básicos no ORIGINAL ([testes/TestesCaminhos.java](testes/TestesCaminhos.java))
 
